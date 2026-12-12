@@ -1,0 +1,8 @@
+nooa[cli]
+pandas
+numpy
+requests
+plotly
+pytest
+python-dotenv
+

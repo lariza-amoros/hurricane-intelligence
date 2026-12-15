@@ -1,0 +1,6 @@
+{
+  "agents": 3,
+  "agentic_method_calls": 4,
+  "workflow_seconds": 62.71516034800152,
+  "llm_execution_seconds": 62.40314124900033
+}

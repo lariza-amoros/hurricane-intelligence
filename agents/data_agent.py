@@ -1,5 +1,5 @@
 import json
-
+import time
 from nooa import Agent, PredictStrategy, strategy
 from config import llm
 from tools.noaa import load_hurricane
@@ -61,9 +61,10 @@ class HurricaneDataAgent(Agent, llm=llm):
             
             "source": "NOAA NHC HURDAT2"
         }
-
+        
+        start = time.perf_counter()
         assessment = await self.assess_quality(
             json.dumps(metadata, indent=2)
         )
-
+        self.execution_seconds = time.perf_counter() - start
         return df, assessment

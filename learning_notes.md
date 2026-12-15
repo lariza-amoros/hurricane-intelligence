@@ -133,3 +133,32 @@ HURDAT2 reconstructs historical hurricane observations and characteristics after
 | Missing wind measurements | 0 |
 | Missing pressure measurements | 0 |
 
+## Review Agent Evaluation
+
+| Scenario | Expected behavior | Actual behavior | Passed? |
+|---|---|---|---|
+| Incorrect numerical claims | Identify all three errors | Detected all three errors | Yes |
+| Unsupported economic impacts | Flag unsupported information | Flagged unsupported impacts and economic losses | Yes |
+| Correct interpretation | Accept supported claims | Accepted the interpretation without corrections | Yes |
+
+## Knowledge Checkpoint 5
+
+**1. Why must the reviewer receive the original numerical metrics?**
+
+Without numerical evidence, the Review Agent cannot verify the accuracy of the scientific interpretation or identify unsupported claims.
+
+**2. Can an AI reviewer generate hallucinations?**
+
+Yes. An AI reviewer can produce errors or interpretations that are not supported by the available data.
+
+**3. What happens if both agents make the same mistake?**
+
+Errors can propagate throughout the multi-agent system, reducing its accuracy and reliability.
+
+**4. Why is human verification still important?**
+
+Human verification is necessary to identify errors, prevent their propagation, and improve the accuracy and reliability of the system.
+
+**5. Did your reviewer detect every intentional error?**
+
+Yes. The reviewer identified all intentional numerical errors and unsupported claims. It also accepted the correct interpretation without requesting corrections.

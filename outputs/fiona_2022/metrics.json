@@ -1,0 +1,14 @@
+{
+  "maximum_wind_knots": 120.0,
+  "maximum_wind_mph": 138.09,
+  "minimum_pressure_hpa": 931.0,
+  "peak_category": 4,
+  "peak_time": "2022-09-21 06:00:00+00:00",
+  "peak_latitude": 23.5,
+  "peak_longitude": -71.8,
+  "average_wind_knots": 69.18032786885246,
+  "duration_hours": 324.0,
+  "landfall_records": 6,
+  "major_hurricane_observations": 16,
+  "wind_pressure_correlation": -0.8675455305130841
+}
